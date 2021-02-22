@@ -2,7 +2,7 @@
 
 | ID | Requirement | Priority | Comment |
 |--- | ---         | ---      | ---     |
-|1|
+|1| A user should be able to shop for groceries | High | None |
 |2|
 |3|
 |4|
