@@ -2,9 +2,9 @@
 
 | ID | Requirement | Priority | Comment |
 |--- | ---         | ---      | ---     |
-|1| A user should be able to browse for groceries | High | None |
-|1| A user should be able to search for groceries | High | None |
-|2| A user should be able to checkout groceries with a cashier | High | None |
-|3| A user should be able to checkout groceries with self-checkout | High | None |
-|3| Redeem Coupons | Low |
-|4| A user should be able to complain to manager | Med ||
+|1| A user should be able to login to application | High | None |
+|1| A user should be able to browse for goods | High | None |
+|2| A user should be able to add/remove goods from cart | High | None |
+|3| A user should be able to search for specific goods | High | None |
+|3| A user should be able to pay online or in person | Low |
+|4| A user should be be able to schedule pickup or delivery | Med ||
