@@ -6,3 +6,4 @@
 |2| Application is user-friendly | Medium | None |
 |3| Application should have secure access | High | None |
 |4| App should support multiple languages | High | English,Spanish,Mandarin|
+|5| App should support multiple operating systems | High | Windows, Mac, Linux |
